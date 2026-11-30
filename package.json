@@ -23,6 +23,6 @@
     "lint:tb": "sh scripts/tb-lint.sh"
   },
   "devDependencies": {
-    "addons-linter": "10.15.0"
+    "addons-linter": "10.16.0"
   }
 }
